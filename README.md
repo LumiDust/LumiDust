@@ -1,7 +1,9 @@
 ![LumiDust · 安和昴](./banner.png)
 
-喜欢折腾 Linux 和容器，也喜欢和朋友联机。  
-有时候只是想开个服，回过神来，已经写了个管理面板。
+**你好，我是 LumiDust。** 平时折腾 Linux、容器和自动化，闲下来就和朋友联机。  
+原本只想开个泰拉瑞亚服务器，后来连管理面板也一起写了。
+
+### 常用技术
 
 ![Java](https://img.shields.io/badge/Java-B95430?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
@@ -12,6 +14,6 @@
 
 ### 精选项目
 
-- [TerraPanel](https://github.com/LumiDust/TerraPanel) · 在浏览器里管理泰拉瑞亚服务器
-- [RimWorldCoop](https://github.com/LumiDust/rimworld-coop-client) · 和朋友一起玩环世界的联机模组
-- [GTNH Skins](https://github.com/LumiDust/GTNH-Skins) · 在 Minecraft 服务器上同步玩家皮肤
+- **[TerraPanel](https://github.com/LumiDust/TerraPanel)** · 在浏览器里开泰拉瑞亚服务器、管理模组、备份存档。
+- **[RimWorldCoop](https://github.com/LumiDust/rimworld-coop-client)** · 《环世界》联机模组，让你和朋友一起经营同一座殖民地。
+- **[GTNH Skins](https://github.com/LumiDust/GTNH-Skins)** · 在 Minecraft 的 GTNH 服务器上随时换肤，其他玩家也能看到。
